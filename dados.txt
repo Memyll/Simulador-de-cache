@@ -1,0 +1,168 @@
+def processo_cache(arq_data):
+    with open(arq_data, 'r') as file:
+        for line in file:
+            line = line.strip()
+            if line.startswith('cache ='):
+                cache_valor = line.split('=')[1].strip()
+                return int(cache_valor)
+
+cache = {
+	0
+	0
+	0
+	0
+
+	0
+	0
+	0
+	0
+
+	0
+	0
+	0
+	0
+
+	0
+	0
+	0
+	0
+}
+MP = {
+P
+H
+J
+W
+
+Q
+K
+L
+B
+
+S
+M
+X
+G
+
+A
+R
+N
+C
+
+V
+D
+Y
+F
+
+Z
+U
+E
+T
+
+O
+I
+B
+K
+
+L
+W
+Q
+M
+
+N
+C
+A
+R
+
+G
+S
+M
+X
+
+F
+Y
+D
+V
+
+T
+E
+U
+Z
+
+I
+O
+K
+B
+
+M
+Q
+L
+W
+
+Z
+U
+E
+T
+
+O
+I
+B
+K
+}
+
+cache = {
+	0
+	0
+	0
+	0
+	
+	0
+	0
+	0
+	0
+
+}
+
+MP = {
+P
+H
+J
+W
+
+Q
+K
+L
+B
+
+S
+M
+X
+G
+
+A
+R
+N
+C
+
+V
+D
+Y
+F
+
+Z
+U
+E
+T
+
+O
+I
+B
+K
+
+L
+W
+Q
+M
+
+}
+
+
